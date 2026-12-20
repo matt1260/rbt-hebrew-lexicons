@@ -1,11 +1,11 @@
 # RBT Hebrew Lexicons
 
-Open data from five Hebrew lexicons of the 19th and early 20th centuries, digitized for the
-[RealBible Translation](https://www.realbible.tech) (RBT). Each one is linked to Strong's numbers, and
+Open data from five Hebrew lexicons of the 19th and early 20th centuries, digitized by the
+[Real Bible Translation Project](https://www.realbible.tech) (RBT). Each one is linked to Strong's numbers, and
 the Fürst and Gesenius entries are linked to scans of their printed pages.
 
 The files are in the **[Releases](https://github.com/matt1260/rbt-hebrew-lexicons/releases/latest)**,
-not in the git history. Browse them online in the [RBT lexicon](https://read.realbible.tech/lexicon/).
+not in the git history. Browse them online in the [RBT lexicon](https://read.realbible.tech/lexicon/hebrew/).
 
 | Dataset | Rows | What it is |
 |---|---|---|
@@ -78,7 +78,7 @@ Expect OCR and translation errors in all of these tables. Check the page scan be
 ## Licence
 
 - **Data and our transcriptions**: [CC BY 4.0](LICENSE). You may copy, change and reuse them for any
-  purpose, including commercial use, if you credit "RealBible Translation (realbible.tech)".
+  purpose, including commercial use, if you credit "Real Bible Translation Project, realbible.tech".
 - **Page scans**: they reproduce printed books from 1857, 1867 and 1915 that are in the public domain.
   Use them freely.
 - **Klein**: only our Strong's links and the headwords are here. Klein's dictionary text on Sefaria is
@@ -89,4 +89,4 @@ Expect OCR and translation errors in all of these tables. Check the page scan be
 
 See [CITATION.cff](CITATION.cff), or cite:
 
-> RealBible Translation. *RBT Hebrew Lexicons* (2026). https://github.com/matt1260/rbt-hebrew-lexicons
+> Real Bible Translation Project. *RBT Hebrew Lexicons* (2026). https://github.com/matt1260/rbt-hebrew-lexicons
