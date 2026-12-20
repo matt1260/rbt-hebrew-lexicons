@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these datasets, please cite them as below."
+title: "RBT Hebrew Lexicons: Fürst, Gesenius, Gesenius–Buhl and BDB linked to Strong's numbers"
+version: 1.0.0
+date-released: 2026-12-21
+authors:
+  - name: "RealBible Translation"
+    website: "https://www.realbible.tech"
+repository-code: "https://github.com/matt1260/rbt-hebrew-lexicons"
+url: "https://www.realbible.tech"
+license: CC-BY-4.0
+keywords: [Hebrew, lexicon, Hebrew Bible, Old Testament, Gesenius, Fürst, BDB, Strong's numbers, digital humanities]

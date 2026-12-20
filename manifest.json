@@ -1,0 +1,98 @@
+{
+ "fuerst": {
+  "title": "Julius Fürst, A Hebrew & Chaldee Lexicon to the Old Testament (1867)",
+  "rows": 15556,
+  "columns": [
+   "id",
+   "hebrew_word",
+   "hebrew_consonantal",
+   "transliteration",
+   "part_of_speech",
+   "definition",
+   "root",
+   "is_root",
+   "strongs_numbers",
+   "source_page",
+   "scan_url",
+   "status"
+  ]
+ },
+ "fuerst_strongs": {
+  "title": "Links from Strong's numbers to Fürst entries",
+  "rows": 15272,
+  "columns": [
+   "strongs",
+   "fuerst_id",
+   "confidence",
+   "mapping_basis"
+  ]
+ },
+ "gesenius_tregelles": {
+  "title": "Wilhelm Gesenius, Hebrew and Chaldee Lexicon, tr. S. P. Tregelles (1857)",
+  "rows": 7506,
+  "columns": [
+   "id",
+   "hebrew_word",
+   "hebrew_consonantal",
+   "transliteration",
+   "part_of_speech",
+   "definition",
+   "root",
+   "is_root",
+   "strongs_numbers",
+   "source_page",
+   "scan_url",
+   "status"
+  ]
+ },
+ "bdb": {
+  "title": "Brown, Driver and Briggs, A Hebrew and English Lexicon of the Old Testament (1906), by Strong's number",
+  "rows": 8037,
+  "columns": [
+   "strongs",
+   "html"
+  ]
+ },
+ "gesenius_buhl": {
+  "title": "Gesenius, Hebräisches und aramäisches Handwörterbuch, 17th ed. by Frants Buhl (1915): German text and English translation",
+  "rows": 17937,
+  "columns": [
+   "id",
+   "headword",
+   "base",
+   "cons_key",
+   "homonym",
+   "lang_code",
+   "morph",
+   "gloss_en",
+   "entry_en",
+   "entry_de",
+   "section",
+   "page",
+   "scan",
+   "strongs"
+  ]
+ },
+ "gesenius_buhl_pages": {
+  "title": "Gesenius-Buhl 1915: front matter and page texts (German with English)",
+  "rows": 1022,
+  "columns": [
+   "seq",
+   "label",
+   "section",
+   "running_head",
+   "scan_url",
+   "chunks"
+  ]
+ },
+ "klein_strongs": {
+  "title": "Links from Strong's numbers to entries of Klein's Comprehensive Etymological Dictionary on Sefaria (links only; the text is Sefaria's, CC BY-NC)",
+  "rows": 5336,
+  "columns": [
+   "strongs",
+   "sefaria_id",
+   "headword",
+   "method"
+  ]
+ }
+}

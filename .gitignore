@@ -1,0 +1,4 @@
+data/
+*.zip
+*.sqlite
+.DS_Store
