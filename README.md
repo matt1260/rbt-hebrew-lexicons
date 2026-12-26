@@ -8,7 +8,8 @@ the Fürst and Gesenius entries are linked to scans of their printed pages.
 text: every article with its etymology, cognates and verse references, in place of the short extracts of 1.0.0.
 
 The files are in the **[Releases](https://github.com/matt1260/rbt-hebrew-lexicons/releases/latest)**,
-not in the git history. Browse them online in the [RBT lexicon](https://read.realbible.tech/lexicon/hebrew/).
+not in the git history. Browse them online in the [RBT lexicon](https://read.realbible.tech/lexicon/hebrew/),
+or read [Fürst page by page](https://read.realbible.tech/library/fuerst/) beside the scans.
 
 | Dataset | Rows | What it is |
 |---|---|---|
