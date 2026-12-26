@@ -1,6 +1,61 @@
 {
  "fuerst": {
-  "title": "Julius Fürst, A Hebrew & Chaldee Lexicon to the Old Testament (1867)",
+  "title": "Julius Fürst, A Hebrew & Chaldee Lexicon to the Old Testament, tr. Samuel Davidson (1867): every article in full",
+  "rows": 12293,
+  "columns": [
+   "id",
+   "headword",
+   "headword_consonantal",
+   "homonym",
+   "language",
+   "gloss",
+   "text",
+   "html",
+   "strongs",
+   "is_cross_reference",
+   "pages",
+   "source_page",
+   "scan_url",
+   "fuerst_short_ids"
+  ]
+ },
+ "fuerst_strongs": {
+  "title": "Links from Strong's numbers to the full Fürst articles",
+  "rows": 8818,
+  "columns": [
+   "strongs",
+   "fuerst_id",
+   "method"
+  ]
+ },
+ "fuerst_appendix": {
+  "title": "Fürst 1867, \"Grammatical and analytical appendix\": verb forms whose root is hard to find, each explained",
+  "rows": 616,
+  "columns": [
+   "id",
+   "forms",
+   "text",
+   "html",
+   "page",
+   "source_page",
+   "scan_url"
+  ]
+ },
+ "fuerst_pages": {
+  "title": "Fürst 1867 page by page: the text on every printed page of the lexicon and its appendix",
+  "rows": 1511,
+  "columns": [
+   "page",
+   "section",
+   "first_head",
+   "last_head",
+   "source_page",
+   "scan_url",
+   "chunks"
+  ]
+ },
+ "fuerst_short": {
+  "title": "Fürst 1867, short extracts: transliteration, part of speech and a condensed definition (the first digitization)",
   "rows": 15556,
   "columns": [
    "id",
@@ -17,8 +72,8 @@
    "status"
   ]
  },
- "fuerst_strongs": {
-  "title": "Links from Strong's numbers to Fürst entries",
+ "fuerst_short_strongs": {
+  "title": "Links from Strong's numbers to the short Fürst extracts",
   "rows": 15272,
   "columns": [
    "strongs",
